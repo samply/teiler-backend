@@ -14,7 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Spring Boot 4.1.2 (Spring Framework 7, Jackson 3)
 - Maven Wrapper with Maven 3.10.1 (.mvn/ was missing from the repository), maven-model 3.10.1
 - Removed SnakeYAML 1.33 pin (security issue) and the unused Log4j2 SLF4J binding
-- GitHub Actions updated, trivy-action pinned
+- GitHub Actions updated, trivy-action v0.36.0 (version tag instead of master)
 
 ### Removed
 - Config App
