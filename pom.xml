@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.1.0</version>
+		<version>3.5.16</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>de.samply</groupId>
@@ -15,11 +15,11 @@
 	<description>Teiler Backend</description>
 	<properties>
 		<java.version>21</java.version>
-		<slf4j-api.version>2.0.7</slf4j-api.version>
-		<log4j-slf4j2-impl.version>2.20.0</log4j-slf4j2-impl.version>
-		<maven-model.version>3.9.4</maven-model.version>
+		<slf4j-api.version>2.0.20</slf4j-api.version>
+		<log4j-slf4j2-impl.version>2.26.1</log4j-slf4j2-impl.version>
+		<maven-model.version>3.10.3</maven-model.version>
 		<json.version>20230618</json.version>
-		<commons-lang3.version>3.13.0</commons-lang3.version>
+		<commons-lang3.version>3.22.0</commons-lang3.version>
 	</properties>
 
 	<dependencies>
